@@ -1,0 +1,12 @@
+{
+  "name": "lot-map",
+  "displayName": "Lot Map",
+  "version": "1.0.0",
+  "description": "Live visual work map for Antigravity: watch model steps, files, shell, network, browser, memory, skills, hooks, and subagents in real time.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Lot Map live monitor",
+    "Show what stations my Antigravity agents are using right now",
+    "Check whether Lot Map hooks are installed and streaming"
+  ]
+}
